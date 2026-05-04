@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Cottage Oracle Readings</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="moon">☾</div>
+      <p class="eyebrow">The Cottage Oracle</p>
+      <h1>Oracle Readings by the Hearth</h1>
+      <p class="lede">Draw a card, ask a question, or choose a small spread. Let the cottage answer softly.</p>
+    </header>
+
+    <main>
+      <section class="question-card">
+        <label for="question">Your question</label>
+        <textarea id="question" placeholder="What do I need to understand right now?"></textarea>
+      </section>
+
+      <section class="controls" aria-label="Reading controls">
+        <button data-spread="1">One Card</button>
+        <button data-spread="3">Past · Present · Path</button>
+        <button data-spread="4">Cottage Cross</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </section>
+
+      <section id="readingIntro" class="reading-intro">
+        <h2>Choose a spread to begin</h2>
+        <p>Cards will appear below with their message, light meaning, shadow meaning, and a simple ritual.</p>
+      </section>
+
+      <section id="spread" class="spread" aria-live="polite"></section>
+
+      <section id="journal" class="journal hidden">
+        <h2>Reading Notes</h2>
+        <div id="summary"></div>
+        <button id="copyBtn" class="secondary">Copy Reading</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built for gentle personal reflection. Not a substitute for medical, legal, financial, or emergency advice.</p>
+    </footer>
+  </div>
+
+  <script src="cards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
